@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-15T20:41:02.7124056Z",
+  "asOf": "2026-12-15T21:41:02.8657100Z",
   "audience": "public",
-  "brief": "LONA briefing  2026-12-15 20:41 UTC\r\n--------------------------------------------------------------\r\n\r\nWHAT THE RULES DID\r\n  Funding is trending: AAVE up 4 days to +10.95%.\r\n      A single day of funding moving is noise. A run of days is a position being built or unwound, and it is what decides whether a carry leg is getting richer or being crowded out from under you.\r\n      AAVE.funding_annual.streak = 4  ·  AAVE.funding_annual = +10.95%\r\n  The carry book got richer: mean yield moved +358.8 bp since yesterday.\r\n      Still gross of the hedge. Finding 012 showed this number is only worth what the spot leg costs to hold.\r\n      carry.mean_yield.change_1d = +358.8 bp  ·  carry.mean_yield = +10.95%\r\n\r\nCONTEXT\r\n  No market in the universe is at a new 50-day high.\r\n      The correct book is 100% cash, which is the rule working rather than failing - it sits out about a third of all days by design.\r\n      breakout.count = 0  ·  universe.size = 20\r\n  Fully in cash.\r\n      breakout.deployed = 0%\r\n  Carry book is 4 legs at +10.95% a year, gross.\r\n      That is what funding pays, not what the trade returns. Finding 012 showed the same yield turning negative once the spot hedge is charged for, so this number is only worth what the hedge is worth. Nothing here has measured this account's actual borrow cost or basis slippage.\r\n      carry.legs = 4  ·  carry.mean_yield = +10.95%\r\n  Fear and Greed reads 5 - extreme fear.\r\n      Recorded for later testing. LONA has not established that this index predicts anything, so it informs no rule.\r\n      sentiment.fear_greed = 5\r\n  Biggest moves in the universe since yesterday: LIT +10.42%, STRK +7.84%.\r\n      LIT.mark.move_1d = +10.42%  ·  STRK.mark.move_1d = +7.84%\r\n",
+  "brief": "LONA briefing  2026-12-15 21:41 UTC\r\n--------------------------------------------------------------\r\n\r\nWHAT THE RULES DID\r\n  Funding is trending: ETH up 4 days to +10.95%; LIT down 3 days to -39.53%.\r\n      A single day of funding moving is noise. A run of days is a position being built or unwound, and it is what decides whether a carry leg is getting richer or being crowded out from under you.\r\n      ETH.funding_annual.streak = 4  ·  ETH.funding_annual = +10.95%  ·  LIT.funding_annual.streak = -3  ·  LIT.funding_annual = -39.53%\r\n\r\nCONTEXT\r\n  No market in the universe is at a new 50-day high.\r\n      The correct book is 100% cash, which is the rule working rather than failing - it sits out about a third of all days by design.\r\n      breakout.count = 0  ·  universe.size = 20\r\n  Fully in cash.\r\n      breakout.deployed = 0%\r\n  Carry book is 4 legs at +10.95% a year, gross.\r\n      That is what funding pays, not what the trade returns. Finding 012 showed the same yield turning negative once the spot hedge is charged for, so this number is only worth what the hedge is worth. Nothing here has measured this account's actual borrow cost or basis slippage.\r\n      carry.legs = 4  ·  carry.mean_yield = +10.95%\r\n  Fear and Greed reads 5 - extreme fear.\r\n      Recorded for later testing. LONA has not established that this index predicts anything, so it informs no rule.\r\n      sentiment.fear_greed = 5\r\n  Biggest moves in the universe since yesterday: LIT +9.34%, STRK +8.45%.\r\n      LIT.mark.move_1d = +9.34%  ·  STRK.mark.move_1d = +8.45%\r\n",
   "problems": [],
   "alarms": 0,
   "warnings": 0,
@@ -9,64 +9,56 @@
     {
       "key": "AAVE.funding_annual",
       "subject": "AAVE",
-      "value": 0.1095000,
-      "display": "+10.95%",
+      "value": 0.0967752240,
+      "display": "+9.68%",
       "unit": "percent",
       "source": "hyperliquid"
     },
     {
       "key": "AAVE.funding_annual.change_1d",
       "subject": "AAVE",
-      "value": 1569.9234000000,
-      "display": "+1569.9 bp",
+      "value": 1279.7834400000,
+      "display": "+1279.8 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "AAVE.funding_annual.change_7d",
       "subject": "AAVE",
-      "value": 1242.4220400000,
-      "display": "+1242.4 bp",
+      "value": 1785.5070000000,
+      "display": "+1785.5 bp",
       "unit": "basispoints",
-      "source": "history"
-    },
-    {
-      "key": "AAVE.funding_annual.streak",
-      "subject": "AAVE",
-      "value": 4,
-      "display": "4",
-      "unit": "number",
       "source": "history"
     },
     {
       "key": "AAVE.mark",
       "subject": "AAVE",
-      "value": 87.488,
-      "display": "$87.488",
+      "value": 86.843,
+      "display": "$86.843",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "AAVE.mark.move_1d",
       "subject": "AAVE",
-      "value": -0.0014723170161041806955271237,
-      "display": "-0.15%",
+      "value": -0.0054057149401591937238733322,
+      "display": "-0.54%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "AAVE.mark.move_7d",
       "subject": "AAVE",
-      "value": -0.0316875297451052008278823699,
-      "display": "-3.17%",
+      "value": -0.0342944833031236447340620726,
+      "display": "-3.43%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "AAVE.mark.streak",
       "subject": "AAVE",
-      "value": -2,
-      "display": "-2",
+      "value": -3,
+      "display": "-3",
       "unit": "number",
       "source": "history"
     },
@@ -81,48 +73,48 @@
     {
       "key": "BNB.funding_annual.change_1d",
       "subject": "BNB",
-      "value": 859.9867200000,
-      "display": "+860 bp",
+      "value": 934.5518400000,
+      "display": "+934.6 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "BNB.funding_annual.change_7d",
       "subject": "BNB",
-      "value": 154.1059200000,
-      "display": "+154.1 bp",
+      "value": 0.0000000,
+      "display": "0 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "BNB.mark",
       "subject": "BNB",
-      "value": 439.595,
-      "display": "$439.595",
+      "value": 436.58,
+      "display": "$436.58",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "BNB.mark.move_1d",
       "subject": "BNB",
-      "value": -0.0035248781593562280403490876,
-      "display": "-0.35%",
+      "value": -0.0068246963010146048500841713,
+      "display": "-0.68%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "BNB.mark.move_7d",
       "subject": "BNB",
-      "value": -0.0185201723637500279086382817,
-      "display": "-1.85%",
+      "value": -0.0229175059307998746698894409,
+      "display": "-2.29%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "BNB.mark.streak",
       "subject": "BNB",
-      "value": -2,
-      "display": "-2",
+      "value": -3,
+      "display": "-3",
       "unit": "number",
       "source": "history"
     },
@@ -137,96 +129,104 @@
     {
       "key": "BTC.funding_annual.change_1d",
       "subject": "BTC",
-      "value": 0.0000000,
-      "display": "0 bp",
+      "value": 968.6282400000,
+      "display": "+968.6 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "BTC.funding_annual.change_7d",
       "subject": "BTC",
-      "value": 831.8320800000,
-      "display": "+831.8 bp",
+      "value": 27.6027600000,
+      "display": "+27.6 bp",
       "unit": "basispoints",
+      "source": "history"
+    },
+    {
+      "key": "BTC.funding_annual.streak",
+      "subject": "BTC",
+      "value": 2,
+      "display": "2",
+      "unit": "number",
       "source": "history"
     },
     {
       "key": "BTC.mark",
       "subject": "BTC",
-      "value": 45536.9,
-      "display": "$45,537",
+      "value": 45207.0,
+      "display": "$45,207",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "BTC.mark.move_1d",
       "subject": "BTC",
-      "value": -0.02270844511213649533211718,
-      "display": "-2.27%",
+      "value": -0.0245970612984659201242798887,
+      "display": "-2.46%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "BTC.mark.move_7d",
       "subject": "BTC",
-      "value": -0.0452479295523639794527728273,
-      "display": "-4.52%",
+      "value": -0.0469695372615157584062401181,
+      "display": "-4.7%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "BTC.mark.streak",
       "subject": "BTC",
-      "value": -2,
-      "display": "-2",
+      "value": -3,
+      "display": "-3",
       "unit": "number",
       "source": "history"
     },
     {
       "key": "DOGE.funding_annual",
       "subject": "DOGE",
-      "value": 0.0588593160,
-      "display": "+5.89%",
+      "value": 0.0434679960,
+      "display": "+4.35%",
       "unit": "percent",
       "source": "hyperliquid"
     },
     {
       "key": "DOGE.funding_annual.change_1d",
       "subject": "DOGE",
-      "value": 1278.9512400000,
-      "display": "+1279 bp",
+      "value": 1315.9622400000,
+      "display": "+1316 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "DOGE.funding_annual.change_7d",
       "subject": "DOGE",
-      "value": 467.8803600000,
-      "display": "+467.9 bp",
+      "value": 447.8812800000,
+      "display": "+447.9 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "DOGE.mark",
       "subject": "DOGE",
-      "value": 0.045155,
-      "display": "$0.0452",
+      "value": 0.044919,
+      "display": "$0.0449",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "DOGE.mark.move_1d",
       "subject": "DOGE",
-      "value": -0.0310709610969250906593996095,
-      "display": "-3.11%",
+      "value": -0.0330642557313529221827575073,
+      "display": "-3.31%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "DOGE.mark.move_7d",
       "subject": "DOGE",
-      "value": -0.0797089634370032201524477235,
-      "display": "-7.97%",
+      "value": -0.0793777668470241023118544024,
+      "display": "-7.94%",
       "unit": "percent",
       "source": "history"
     },
@@ -241,49 +241,57 @@
     {
       "key": "ENA.funding_annual",
       "subject": "ENA",
-      "value": 0.1095000,
-      "display": "+10.95%",
+      "value": 0.0661870560,
+      "display": "+6.62%",
       "unit": "percent",
       "source": "hyperliquid"
     },
     {
       "key": "ENA.funding_annual.change_1d",
       "subject": "ENA",
-      "value": 0.0000000,
-      "display": "0 bp",
+      "value": -433.1294400000,
+      "display": "-433.1 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "ENA.funding_annual.change_7d",
       "subject": "ENA",
-      "value": 0.0000000,
-      "display": "0 bp",
+      "value": -433.1294400000,
+      "display": "-433.1 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "ENA.mark",
       "subject": "ENA",
-      "value": 0.100785,
-      "display": "$0.1008",
+      "value": 0.098977,
+      "display": "$0.099",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "ENA.mark.move_1d",
       "subject": "ENA",
-      "value": 0.0116842834342156774174119914,
-      "display": "+1.17%",
+      "value": -0.0114163004394726328405912905,
+      "display": "-1.14%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "ENA.mark.move_7d",
       "subject": "ENA",
-      "value": -0.0960094717864542690310254823,
-      "display": "-9.6%",
+      "value": -0.1073502886002886002886002886,
+      "display": "-10.74%",
       "unit": "percent",
+      "source": "history"
+    },
+    {
+      "key": "ENA.mark.streak",
+      "subject": "ENA",
+      "value": -2,
+      "display": "-2",
+      "unit": "number",
       "source": "history"
     },
     {
@@ -297,40 +305,48 @@
     {
       "key": "ETH.funding_annual.change_1d",
       "subject": "ETH",
-      "value": 0.0000000,
-      "display": "0 bp",
+      "value": 45.990000000,
+      "display": "+46 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "ETH.funding_annual.change_7d",
       "subject": "ETH",
-      "value": 0.0000000,
-      "display": "0 bp",
+      "value": 1036.9737600000,
+      "display": "+1037 bp",
       "unit": "basispoints",
+      "source": "history"
+    },
+    {
+      "key": "ETH.funding_annual.streak",
+      "subject": "ETH",
+      "value": 4,
+      "display": "4",
+      "unit": "number",
       "source": "history"
     },
     {
       "key": "ETH.mark",
       "subject": "ETH",
-      "value": 1409.4,
-      "display": "$1,409",
+      "value": 1404.4,
+      "display": "$1,404",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "ETH.mark.move_1d",
       "subject": "ETH",
-      "value": -0.0179765886287625418060200669,
-      "display": "-1.8%",
+      "value": -0.0128628663808251915372179658,
+      "display": "-1.29%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "ETH.mark.move_7d",
       "subject": "ETH",
-      "value": -0.0197523994992349422729169565,
-      "display": "-1.98%",
+      "value": -0.0182316425255858173480230412,
+      "display": "-1.82%",
       "unit": "percent",
       "source": "history"
     },
@@ -353,8 +369,8 @@
     {
       "key": "HYPE.funding_annual.change_1d",
       "subject": "HYPE",
-      "value": 1187.1114000000,
-      "display": "+1187.1 bp",
+      "value": 0.0000000,
+      "display": "0 bp",
       "unit": "basispoints",
       "source": "history"
     },
@@ -369,72 +385,88 @@
     {
       "key": "HYPE.mark",
       "subject": "HYPE",
-      "value": 63.947,
-      "display": "$63.947",
+      "value": 63.483,
+      "display": "$63.483",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "HYPE.mark.move_1d",
       "subject": "HYPE",
-      "value": 0.0407193425014240377573439661,
-      "display": "+4.07%",
+      "value": 0.0273327507525002427420137877,
+      "display": "+2.73%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "HYPE.mark.move_7d",
       "subject": "HYPE",
-      "value": 0.070565191187303288019821871,
-      "display": "+7.06%",
+      "value": 0.0692413932493431247052482652,
+      "display": "+6.92%",
       "unit": "percent",
+      "source": "history"
+    },
+    {
+      "key": "HYPE.mark.streak",
+      "subject": "HYPE",
+      "value": 4,
+      "display": "4",
+      "unit": "number",
       "source": "history"
     },
     {
       "key": "LIT.funding_annual",
       "subject": "LIT",
-      "value": -0.3094286040,
-      "display": "-30.94%",
+      "value": -0.3953116440,
+      "display": "-39.53%",
       "unit": "percent",
       "source": "hyperliquid"
     },
     {
       "key": "LIT.funding_annual.change_1d",
       "subject": "LIT",
-      "value": 4940.6750400000,
-      "display": "+4940.7 bp",
+      "value": -1986.1197600000,
+      "display": "-1986.1 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "LIT.funding_annual.change_7d",
       "subject": "LIT",
-      "value": -4189.2860400000,
-      "display": "-4189.3 bp",
+      "value": -3024.9331200000,
+      "display": "-3024.9 bp",
       "unit": "basispoints",
+      "source": "history"
+    },
+    {
+      "key": "LIT.funding_annual.streak",
+      "subject": "LIT",
+      "value": -3,
+      "display": "-3",
+      "unit": "number",
       "source": "history"
     },
     {
       "key": "LIT.mark",
       "subject": "LIT",
-      "value": 2.2401,
-      "display": "$2.2401",
+      "value": 2.2285,
+      "display": "$2.2285",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "LIT.mark.move_1d",
       "subject": "LIT",
-      "value": 0.1042166376329806898877002659,
-      "display": "+10.42%",
+      "value": 0.0934203424758353368333251558,
+      "display": "+9.34%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "LIT.mark.move_7d",
       "subject": "LIT",
-      "value": 0.2033843674456083803384367446,
-      "display": "+20.34%",
+      "value": 0.2137138500081694896792113719,
+      "display": "+21.37%",
       "unit": "percent",
       "source": "history"
     },
@@ -449,8 +481,8 @@
     {
       "key": "NEAR.funding_annual.change_1d",
       "subject": "NEAR",
-      "value": 486.6355200000,
-      "display": "+486.6 bp",
+      "value": 0.0000000,
+      "display": "0 bp",
       "unit": "basispoints",
       "source": "history"
     },
@@ -465,24 +497,24 @@
     {
       "key": "NEAR.mark",
       "subject": "NEAR",
-      "value": 2.3857,
-      "display": "$2.3857",
+      "value": 2.3606,
+      "display": "$2.3606",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "NEAR.mark.move_1d",
       "subject": "NEAR",
-      "value": 0.0258869060417114599010965384,
-      "display": "+2.59%",
+      "value": 0.0108770126755738266529633436,
+      "display": "+1.09%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "NEAR.mark.move_7d",
       "subject": "NEAR",
-      "value": -0.2037448058341538307494618093,
-      "display": "-20.37%",
+      "value": -0.2084101807451125046108447068,
+      "display": "-20.84%",
       "unit": "percent",
       "source": "history"
     },
@@ -513,72 +545,80 @@
     {
       "key": "PUMP.mark",
       "subject": "PUMP",
-      "value": 0.002353,
-      "display": "$0.0024",
+      "value": 0.002334,
+      "display": "$0.0023",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "PUMP.mark.move_1d",
       "subject": "PUMP",
-      "value": 0.0142241379310344827586206897,
-      "display": "+1.42%",
+      "value": -0.0034158838599487617421007686,
+      "display": "-0.34%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "PUMP.mark.move_7d",
       "subject": "PUMP",
-      "value": -0.0195833333333333333333333333,
-      "display": "-1.96%",
+      "value": -0.0205623164078892152748636173,
+      "display": "-2.06%",
       "unit": "percent",
+      "source": "history"
+    },
+    {
+      "key": "PUMP.mark.streak",
+      "subject": "PUMP",
+      "value": -2,
+      "display": "-2",
+      "unit": "number",
       "source": "history"
     },
     {
       "key": "SOL.funding_annual",
       "subject": "SOL",
-      "value": 0.0286355640,
-      "display": "+2.86%",
+      "value": 0.0905617560,
+      "display": "+9.06%",
       "unit": "percent",
       "source": "hyperliquid"
     },
     {
       "key": "SOL.funding_annual.change_1d",
       "subject": "SOL",
-      "value": 139.9322400000,
-      "display": "+139.9 bp",
+      "value": 1110.2774400000,
+      "display": "+1110.3 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "SOL.funding_annual.change_7d",
       "subject": "SOL",
-      "value": 306.8365200000,
-      "display": "+306.8 bp",
+      "value": 1397.6229600000,
+      "display": "+1397.6 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "SOL.mark",
       "subject": "SOL",
-      "value": 56.128,
-      "display": "$56.128",
+      "value": 55.684,
+      "display": "$55.684",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "SOL.mark.move_1d",
       "subject": "SOL",
-      "value": -0.0056830260342115332832584572,
-      "display": "-0.57%",
+      "value": -0.0125899918431038762988970458,
+      "display": "-1.26%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "SOL.mark.move_7d",
       "subject": "SOL",
-      "value": -0.0646112823931339055078743438,
-      "display": "-6.46%",
+      "value": -0.0682061579651941097724230254,
+      "display": "-6.82%",
       "unit": "percent",
       "source": "history"
     },
@@ -593,48 +633,48 @@
     {
       "key": "STRK.funding_annual",
       "subject": "STRK",
-      "value": -0.0901938360,
-      "display": "-9.02%",
+      "value": -0.3471579240,
+      "display": "-34.72%",
       "unit": "percent",
       "source": "hyperliquid"
     },
     {
       "key": "STRK.funding_annual.change_1d",
       "subject": "STRK",
-      "value": 11373.9577200000,
-      "display": "+11374 bp",
+      "value": 16016.1532800000,
+      "display": "+16016.2 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "STRK.funding_annual.change_7d",
       "subject": "STRK",
-      "value": 3866.6377200000,
-      "display": "+3866.6 bp",
+      "value": 2013.7575600000,
+      "display": "+2013.8 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "STRK.mark",
       "subject": "STRK",
-      "value": 0.04427,
-      "display": "$0.0443",
+      "value": 0.04478,
+      "display": "$0.0448",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "STRK.mark.move_1d",
       "subject": "STRK",
-      "value": 0.0784409257003654080389768575,
-      "display": "+7.84%",
+      "value": 0.0845240978445144102688302252,
+      "display": "+8.45%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "STRK.mark.move_7d",
       "subject": "STRK",
-      "value": -0.1085380587998389045509464358,
-      "display": "-10.85%",
+      "value": -0.0938891137191420477539457709,
+      "display": "-9.39%",
       "unit": "percent",
       "source": "history"
     },
@@ -649,56 +689,56 @@
     {
       "key": "TRUMP.funding_annual",
       "subject": "TRUMP",
-      "value": -0.5502611520,
-      "display": "-55.03%",
+      "value": -0.4098252120,
+      "display": "-40.98%",
       "unit": "percent",
       "source": "hyperliquid"
     },
     {
       "key": "TRUMP.funding_annual.change_1d",
       "subject": "TRUMP",
-      "value": -3022.5066000000,
-      "display": "-3022.5 bp",
+      "value": -1128.6822000000,
+      "display": "-1128.7 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "TRUMP.funding_annual.change_7d",
       "subject": "TRUMP",
-      "value": -4379.4306000000,
-      "display": "-4379.4 bp",
+      "value": -1846.2225600000,
+      "display": "-1846.2 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "TRUMP.mark",
       "subject": "TRUMP",
-      "value": 0.76102,
-      "display": "$0.761",
+      "value": 0.75971,
+      "display": "$0.7597",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "TRUMP.mark.move_1d",
       "subject": "TRUMP",
-      "value": 0.0244322694414904357424583036,
-      "display": "+2.44%",
+      "value": 0.021829773497605853553558939,
+      "display": "+2.18%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "TRUMP.mark.move_7d",
       "subject": "TRUMP",
-      "value": 0.0148963125958525038341001534,
-      "display": "+1.49%",
+      "value": 0.0151393677009006119885619605,
+      "display": "+1.51%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "TRUMP.mark.streak",
       "subject": "TRUMP",
-      "value": 3,
-      "display": "3",
+      "value": 2,
+      "display": "2",
       "unit": "number",
       "source": "history"
     },
@@ -729,24 +769,24 @@
     {
       "key": "UNI.mark",
       "subject": "UNI",
-      "value": 3.923,
-      "display": "$3.923",
+      "value": 3.8896,
+      "display": "$3.8896",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "UNI.mark.move_1d",
       "subject": "UNI",
-      "value": 0.0148751778553874013711033501,
-      "display": "+1.49%",
+      "value": 0.0106794855138365596985838638,
+      "display": "+1.07%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "UNI.mark.move_7d",
       "subject": "UNI",
-      "value": 0.0097032404190152626566803078,
-      "display": "+0.97%",
+      "value": 0.0016223315221589884891715809,
+      "display": "+0.16%",
       "unit": "percent",
       "source": "history"
     },
@@ -777,47 +817,47 @@
     {
       "key": "VVV.mark",
       "subject": "VVV",
-      "value": 23.2,
-      "display": "$23.20",
+      "value": 23.36,
+      "display": "$23.36",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "VVV.mark.move_1d",
       "subject": "VVV",
-      "value": 0.0479481446349120310770829099,
-      "display": "+4.79%",
+      "value": 0.0449049700081856853386771396,
+      "display": "+4.49%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "VVV.mark.move_7d",
       "subject": "VVV",
-      "value": 0.0124814523871868726542724972,
-      "display": "+1.25%",
+      "value": 0.0267951332723820240523243547,
+      "display": "+2.68%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "WLFI.funding_annual",
       "subject": "WLFI",
-      "value": -1.1087567040,
-      "display": "-110.88%",
+      "value": -1.3610823720,
+      "display": "-136.11%",
       "unit": "percent",
       "source": "hyperliquid"
     },
     {
       "key": "WLFI.funding_annual.change_1d",
       "subject": "WLFI",
-      "value": -8248.8189600000,
-      "display": "-8248.8 bp",
+      "value": -10772.0756400000,
+      "display": "-10772.1 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "WLFI.mark",
       "subject": "WLFI",
-      "value": 0.006245,
+      "value": 0.006231,
       "display": "$0.0062",
       "unit": "usd",
       "source": "hyperliquid"
@@ -825,112 +865,104 @@
     {
       "key": "WLFI.mark.move_1d",
       "subject": "WLFI",
-      "value": -0.010457930597369672001267628,
-      "display": "-1.05%",
+      "value": -0.0126762795119632387894153066,
+      "display": "-1.27%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "XMR.funding_annual",
       "subject": "XMR",
-      "value": -0.3487758960,
-      "display": "-34.88%",
+      "value": 0.1095000,
+      "display": "+10.95%",
       "unit": "percent",
       "source": "hyperliquid"
     },
     {
       "key": "XMR.funding_annual.change_1d",
       "subject": "XMR",
-      "value": 6382.7725200000,
-      "display": "+6382.8 bp",
+      "value": 5823.7093200000,
+      "display": "+5823.7 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "XMR.funding_annual.change_7d",
       "subject": "XMR",
-      "value": -4582.7589600000,
-      "display": "-4582.8 bp",
+      "value": 0.0000000,
+      "display": "0 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "XMR.mark",
       "subject": "XMR",
-      "value": 354.759,
-      "display": "$354.759",
+      "value": 351.04,
+      "display": "$351.04",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "XMR.mark.move_1d",
       "subject": "XMR",
-      "value": 0.0121800907301206881794059745,
-      "display": "+1.22%",
+      "value": -0.0161986435737907067989462474,
+      "display": "-1.62%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "XMR.mark.move_7d",
       "subject": "XMR",
-      "value": 0.0400744671494327010466445806,
-      "display": "+4.01%",
+      "value": 0.0235595987870305574994168416,
+      "display": "+2.36%",
       "unit": "percent",
-      "source": "history"
-    },
-    {
-      "key": "XMR.mark.streak",
-      "subject": "XMR",
-      "value": 4,
-      "display": "4",
-      "unit": "number",
       "source": "history"
     },
     {
       "key": "XRP.funding_annual",
       "subject": "XRP",
-      "value": -0.0498163680,
-      "display": "-4.98%",
+      "value": -0.0696744120,
+      "display": "-6.97%",
       "unit": "percent",
       "source": "hyperliquid"
     },
     {
       "key": "XRP.funding_annual.change_1d",
       "subject": "XRP",
-      "value": 1078.2684000000,
-      "display": "+1078.3 bp",
+      "value": 991.3516800000,
+      "display": "+991.4 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "XRP.funding_annual.change_7d",
       "subject": "XRP",
-      "value": -633.9086400000,
-      "display": "-633.9 bp",
+      "value": -666.3556800000,
+      "display": "-666.4 bp",
       "unit": "basispoints",
       "source": "history"
     },
     {
       "key": "XRP.mark",
       "subject": "XRP",
-      "value": 0.7572,
-      "display": "$0.7572",
+      "value": 0.75459,
+      "display": "$0.7546",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "XRP.mark.move_1d",
       "subject": "XRP",
-      "value": -0.0073023322888944242694390183,
-      "display": "-0.73%",
+      "value": -0.0023929138022210470650449498,
+      "display": "-0.24%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "XRP.mark.move_7d",
       "subject": "XRP",
-      "value": -0.0456264179480715906226367532,
-      "display": "-4.56%",
+      "value": -0.0458735316803014401861241418,
+      "display": "-4.59%",
       "unit": "percent",
       "source": "history"
     },
@@ -953,8 +985,8 @@
     {
       "key": "ZEC.funding_annual.change_1d",
       "subject": "ZEC",
-      "value": 1626.556800000,
-      "display": "+1626.6 bp",
+      "value": 305.2334400000,
+      "display": "+305.2 bp",
       "unit": "basispoints",
       "source": "history"
     },
@@ -969,24 +1001,24 @@
     {
       "key": "ZEC.mark",
       "subject": "ZEC",
-      "value": 634.3431,
-      "display": "$634.3431",
+      "value": 631.52,
+      "display": "$631.52",
       "unit": "usd",
       "source": "hyperliquid"
     },
     {
       "key": "ZEC.mark.move_1d",
       "subject": "ZEC",
-      "value": -0.0289874173401910360029390154,
-      "display": "-2.9%",
+      "value": -0.0413945074783280810297297941,
+      "display": "-4.14%",
       "unit": "percent",
       "source": "history"
     },
     {
       "key": "ZEC.mark.move_7d",
       "subject": "ZEC",
-      "value": -0.1728584840463678919299526672,
-      "display": "-17.29%",
+      "value": -0.1750336377055818996486002796,
+      "display": "-17.5%",
       "unit": "percent",
       "source": "history"
     },
@@ -1098,8 +1130,8 @@
     },
     {
       "key": "carry.mean_yield.change_1d",
-      "value": 358.8030300000,
-      "display": "+358.8 bp",
+      "value": 87.8058600000,
+      "display": "+87.8 bp",
       "unit": "basispoints",
       "source": "history"
     },
@@ -1113,15 +1145,15 @@
     {
       "key": "kPEPE.funding_annual",
       "subject": "kPEPE",
-      "value": 0.1095000,
-      "display": "+10.95%",
+      "value": -0.0387156960,
+      "display": "-3.87%",
       "unit": "percent",
       "source": "hyperliquid"
     },
     {
       "key": "kPEPE.mark",
       "subject": "kPEPE",
-      "value": 0.003489,
+      "value": 0.003495,
       "display": "$0.0035",
       "unit": "usd",
       "source": "hyperliquid"
@@ -1149,15 +1181,15 @@
     },
     {
       "key": "recorder.mb_today",
-      "value": 354.061208,
-      "display": "354.061208",
+      "value": 369.799806,
+      "display": "369.799806",
       "unit": "number",
       "source": "disk"
     },
     {
       "key": "recorder.mb_today.change_1d",
-      "value": 34.607142,
-      "display": "34.607142",
+      "value": 33.181277,
+      "display": "33.181277",
       "unit": "number",
       "source": "history"
     },
@@ -1170,8 +1202,8 @@
     },
     {
       "key": "recorder.minutes_since_write",
-      "value": 0.00815886,
-      "display": "0.00815886",
+      "value": 0.0009369,
+      "display": "0.0009369",
       "unit": "number",
       "source": "disk"
     },
@@ -1222,21 +1254,13 @@
     {
       "severity": "signal",
       "topic": "changes",
-      "headline": "Funding is trending: AAVE up 4 days to +10.95%.",
+      "headline": "Funding is trending: ETH up 4 days to +10.95%; LIT down 3 days to -39.53%.",
       "detail": "A single day of funding moving is noise. A run of days is a position being built or unwound, and it is what decides whether a carry leg is getting richer or being crowded out from under you.",
       "evidence": [
-        "AAVE.funding_annual.streak = 4",
-        "AAVE.funding_annual = +10.95%"
-      ]
-    },
-    {
-      "severity": "signal",
-      "topic": "changes",
-      "headline": "The carry book got richer: mean yield moved +358.8 bp since yesterday.",
-      "detail": "Still gross of the hedge. Finding 012 showed this number is only worth what the spot leg costs to hold.",
-      "evidence": [
-        "carry.mean_yield.change_1d = +358.8 bp",
-        "carry.mean_yield = +10.95%"
+        "ETH.funding_annual.streak = 4",
+        "ETH.funding_annual = +10.95%",
+        "LIT.funding_annual.streak = -3",
+        "LIT.funding_annual = -39.53%"
       ]
     },
     {
@@ -1279,10 +1303,10 @@
     {
       "severity": "note",
       "topic": "changes",
-      "headline": "Biggest moves in the universe since yesterday: LIT +10.42%, STRK +7.84%.",
+      "headline": "Biggest moves in the universe since yesterday: LIT +9.34%, STRK +8.45%.",
       "evidence": [
-        "LIT.mark.move_1d = +10.42%",
-        "STRK.mark.move_1d = +7.84%"
+        "LIT.mark.move_1d = +9.34%",
+        "STRK.mark.move_1d = +8.45%"
       ]
     }
   ],
