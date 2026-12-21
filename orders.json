@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T00:18:07.7414104+00:00",
+  "at": "2026-12-21T00:18:12.6428579+00:00",
   "mode": "DryRun",
   "paper": true,
   "note": "Paper book only. No order has been placed and nothing here is an account balance.",
@@ -28,16 +28,16 @@
     "WLFI"
   ],
   "weightPerLeg": 0.05,
-  "deployedFraction": 0,
+  "deployedFraction": 0.05,
   "excludedNonCrypto": [],
   "accountTooSmall": false,
   "smallestViableAccountUsd": 340,
   "minimumOrderValueUsd": 10,
-  "openPaperPnlUsd": 0,
-  "openPaperPnlPct": 0,
+  "openPaperPnlUsd": -0.26,
+  "openPaperPnlPct": -0.000761,
   "forward": {
     "hasHistory": true,
-    "runs": 140,
+    "runs": 141,
     "startUsd": 1000,
     "currentUsd": 1039.78,
     "peakUsd": 1072.74,
@@ -746,6 +746,11 @@
         "at": "2026-12-20T00:18:07.7414104+00:00",
         "equityUsd": 1039.78,
         "drawdown": -0.030725
+      },
+      {
+        "at": "2026-12-21T00:18:12.6428579+00:00",
+        "equityUsd": 1039.78,
+        "drawdown": -0.030725
       }
     ]
   },
@@ -760,13 +765,13 @@
     "holdDays": 2,
     "note": "A second book scored alongside the first and traded by nobody. Same markets, same ranking, same day - it differs only in when it lets go. Nothing here is adopted and nothing here can place an order.",
     "why": "Finding 029: exiting a failed breakout after two days rather than five more than halved the drawdown in every year tested. It was the best column of a 70-cell grid, so no backtest can settle it - only days nobody has seen yet.",
-    "heldCount": 0,
-    "deployedFraction": 0,
+    "heldCount": 1,
+    "deployedFraction": 0.05,
     "releasedEarly": [],
-    "openPaperPnlUsd": 0,
-    "givenUpUsd": 0,
+    "openPaperPnlUsd": -0.26,
+    "givenUpUsd": 0.00,
     "forward": {
-      "daysRecorded": 125,
+      "daysRecorded": 126,
       "daysDiffered": 57,
       "incumbentUsd": 336.99,
       "shadowUsd": 320.78,
@@ -779,10 +784,10 @@
   },
   "goLive": {
     "requiredCleanDays": 90,
-    "cleanDaysInARow": 121,
+    "cleanDaysInARow": 122,
     "daysRemaining": 0,
     "streakStarted": "2026-08-22",
-    "lastRecorded": "2026-12-20",
+    "lastRecorded": "2026-12-21",
     "missedDays": 3,
     "contaminatedDays": 4,
     "voidedDays": 0,
@@ -790,16 +795,40 @@
     "longestGapHours": 103.4,
     "stalled": false,
     "met": true,
-    "summary": "121 clean days in a row. The operational gate is met; the next step is one hand-placed minimum-size order watched by a human, not a program.",
+    "summary": "122 clean days in a row. The operational gate is met; the next step is one hand-placed minimum-size order watched by a human, not a program.",
     "note": "Clearing this permits ONE hand-placed minimum-size order watched by a human. It does not permit automated trading, and there is no order-placement code in this build to permit."
   },
-  "positions": [],
-  "orders": [],
+  "positions": [
+    {
+      "coin": "VVV",
+      "barsSinceEntry": 0,
+      "barsRemaining": 4,
+      "entryPrice": 31.28,
+      "price": 30.804,
+      "returnSinceEntry": -0.015217,
+      "notionalUsd": 17.00,
+      "paperPnlUsd": -0.26
+    }
+  ],
+  "orders": [
+    {
+      "coin": "VVV",
+      "reason": "entry - new high, 0 bar(s) into a 5-bar hold",
+      "deltaNotionalUsd": 17.00,
+      "placeable": true
+    }
+  ],
   "reconciliation": {
     "wasChecked": true,
     "clean": true,
     "hasInversion": false,
-    "summary": "flat account, empty book - nothing to hold and nothing held",
-    "problems": []
+    "summary": "paper only - the rule wants 1 position(s) and none has been placed, which is the expected state while nothing is being traded",
+    "problems": [
+      {
+        "coin": "VVV",
+        "status": "Missing",
+        "detail": "the rule wants it and the account does not hold it"
+      }
+    ]
   }
 }
