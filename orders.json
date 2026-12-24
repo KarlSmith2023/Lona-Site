@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-23T00:17:47.5271769+00:00",
+  "at": "2026-12-24T00:17:47.4212479+00:00",
   "mode": "DryRun",
   "paper": true,
   "note": "Paper book only. No order has been placed and nothing here is an account balance.",
-  "paperEquityUsd": 360,
+  "paperEquityUsd": 350,
   "eligibleCount": 20,
   "eligible": [
     "BTC",
@@ -31,20 +31,20 @@
   "deployedFraction": 0.05,
   "excludedNonCrypto": [],
   "accountTooSmall": false,
-  "smallestViableAccountUsd": 360,
+  "smallestViableAccountUsd": 350,
   "minimumOrderValueUsd": 10,
-  "openPaperPnlUsd": -1.27,
-  "openPaperPnlPct": -0.003523,
+  "openPaperPnlUsd": -0.13,
+  "openPaperPnlPct": -0.000383,
   "forward": {
     "hasHistory": true,
-    "runs": 143,
+    "runs": 144,
     "startUsd": 1000,
-    "currentUsd": 1038.82,
+    "currentUsd": 1040.73,
     "peakUsd": 1072.74,
-    "returnSinceStart": 0.038823,
-    "drawdown": -0.031615,
+    "returnSinceStart": 0.040729,
+    "drawdown": -0.029838,
     "worstDrawdown": -0.031615,
-    "bandUsed": 0.1171,
+    "bandUsed": 0.1105,
     "outsideNormalBand": false,
     "history": [
       {
@@ -761,6 +761,11 @@
         "at": "2026-12-23T00:17:47.5271769+00:00",
         "equityUsd": 1038.82,
         "drawdown": -0.031615
+      },
+      {
+        "at": "2026-12-24T00:17:47.4212479+00:00",
+        "equityUsd": 1040.73,
+        "drawdown": -0.029838
       }
     ]
   },
@@ -775,19 +780,17 @@
     "holdDays": 2,
     "note": "A second book scored alongside the first and traded by nobody. Same markets, same ranking, same day - it differs only in when it lets go. Nothing here is adopted and nothing here can place an order.",
     "why": "Finding 029: exiting a failed breakout after two days rather than five more than halved the drawdown in every year tested. It was the best column of a 70-cell grid, so no backtest can settle it - only days nobody has seen yet.",
-    "heldCount": 0,
-    "deployedFraction": 0,
-    "releasedEarly": [
-      "VVV"
-    ],
-    "openPaperPnlUsd": 0,
-    "givenUpUsd": -1.27,
+    "heldCount": 1,
+    "deployedFraction": 0.05,
+    "releasedEarly": [],
+    "openPaperPnlUsd": -0.13,
+    "givenUpUsd": 0.00,
     "forward": {
-      "daysRecorded": 128,
+      "daysRecorded": 129,
       "daysDiffered": 58,
-      "incumbentUsd": 336.04,
+      "incumbentUsd": 337.94,
       "shadowUsd": 319.83,
-      "returnGap": -0.054038,
+      "returnGap": -0.060393,
       "incumbentWorstDrawdown": -0.091673,
       "shadowWorstDrawdown": -0.081920,
       "drawdownGap": 0.009753
@@ -796,10 +799,10 @@
   },
   "goLive": {
     "requiredCleanDays": 90,
-    "cleanDaysInARow": 124,
+    "cleanDaysInARow": 125,
     "daysRemaining": 0,
     "streakStarted": "2026-08-22",
-    "lastRecorded": "2026-12-23",
+    "lastRecorded": "2026-12-24",
     "missedDays": 3,
     "contaminatedDays": 4,
     "voidedDays": 0,
@@ -807,26 +810,26 @@
     "longestGapHours": 103.4,
     "stalled": false,
     "met": true,
-    "summary": "124 clean days in a row. The operational gate is met; the next step is one hand-placed minimum-size order watched by a human, not a program.",
+    "summary": "125 clean days in a row. The operational gate is met; the next step is one hand-placed minimum-size order watched by a human, not a program.",
     "note": "Clearing this permits ONE hand-placed minimum-size order watched by a human. It does not permit automated trading, and there is no order-placement code in this build to permit."
   },
   "positions": [
     {
       "coin": "VVV",
-      "barsSinceEntry": 2,
-      "barsRemaining": 2,
-      "entryPrice": 31.28,
-      "price": 29.076,
-      "returnSinceEntry": -0.070460,
-      "notionalUsd": 18.00,
-      "paperPnlUsd": -1.27
+      "barsSinceEntry": 0,
+      "barsRemaining": 4,
+      "entryPrice": 32.404,
+      "price": 32.156,
+      "returnSinceEntry": -0.007653,
+      "notionalUsd": 17.50,
+      "paperPnlUsd": -0.13
     }
   ],
   "orders": [
     {
       "coin": "VVV",
-      "reason": "entry - new high, 2 bar(s) into a 5-bar hold",
-      "deltaNotionalUsd": 18.00,
+      "reason": "entry - new high, 0 bar(s) into a 5-bar hold",
+      "deltaNotionalUsd": 17.50,
       "placeable": true
     }
   ],
