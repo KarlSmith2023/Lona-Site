@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T00:17:45.3989440+00:00",
+  "at": "2026-12-26T00:17:51.6297131+00:00",
   "mode": "DryRun",
   "paper": true,
   "note": "Paper book only. No order has been placed and nothing here is an account balance.",
@@ -33,18 +33,18 @@
   "accountTooSmall": false,
   "smallestViableAccountUsd": 370,
   "minimumOrderValueUsd": 10,
-  "openPaperPnlUsd": -0.10,
-  "openPaperPnlPct": -0.000260,
+  "openPaperPnlUsd": -1.49,
+  "openPaperPnlPct": -0.004014,
   "forward": {
     "hasHistory": true,
-    "runs": 145,
+    "runs": 146,
     "startUsd": 1000,
-    "currentUsd": 1041.47,
+    "currentUsd": 1040.07,
     "peakUsd": 1072.74,
-    "returnSinceStart": 0.041468,
-    "drawdown": -0.029149,
+    "returnSinceStart": 0.040074,
+    "drawdown": -0.030449,
     "worstDrawdown": -0.031615,
-    "bandUsed": 0.1080,
+    "bandUsed": 0.1128,
     "outsideNormalBand": false,
     "history": [
       {
@@ -771,6 +771,11 @@
         "at": "2026-12-25T00:17:45.3989440+00:00",
         "equityUsd": 1041.47,
         "drawdown": -0.029149
+      },
+      {
+        "at": "2026-12-26T00:17:51.6297131+00:00",
+        "equityUsd": 1040.07,
+        "drawdown": -0.030449
       }
     ]
   },
@@ -788,26 +793,26 @@
     "heldCount": 2,
     "deployedFraction": 0.10,
     "releasedEarly": [],
-    "openPaperPnlUsd": -0.10,
+    "openPaperPnlUsd": -1.49,
     "givenUpUsd": 0.00,
     "forward": {
-      "daysRecorded": 130,
+      "daysRecorded": 131,
       "daysDiffered": 58,
-      "incumbentUsd": 338.68,
-      "shadowUsd": 320.56,
+      "incumbentUsd": 337.29,
+      "shadowUsd": 319.17,
       "returnGap": -0.060393,
       "incumbentWorstDrawdown": -0.091673,
-      "shadowWorstDrawdown": -0.081920,
-      "drawdownGap": 0.009753
+      "shadowWorstDrawdown": -0.083802,
+      "drawdownGap": 0.007872
     },
     "verdict": "Not adopted, and it is not an arbiter. Finding 035 measured that this comparison needs about 8.7 years to resolve, so it will never be settled by waiting. It is kept as a DIVERGENCE MONITOR: it is worth reading only if the two books drift further apart than the backtest says they should, which is evidence about the plumbing and never about which rule is better."
   },
   "goLive": {
     "requiredCleanDays": 90,
-    "cleanDaysInARow": 126,
+    "cleanDaysInARow": 127,
     "daysRemaining": 0,
     "streakStarted": "2026-08-22",
-    "lastRecorded": "2026-12-25",
+    "lastRecorded": "2026-12-26",
     "missedDays": 3,
     "contaminatedDays": 4,
     "voidedDays": 0,
@@ -815,41 +820,41 @@
     "longestGapHours": 103.4,
     "stalled": false,
     "met": true,
-    "summary": "126 clean days in a row. The operational gate is met; the next step is one hand-placed minimum-size order watched by a human, not a program.",
+    "summary": "127 clean days in a row. The operational gate is met; the next step is one hand-placed minimum-size order watched by a human, not a program.",
     "note": "Clearing this permits ONE hand-placed minimum-size order watched by a human. It does not permit automated trading, and there is no order-placement code in this build to permit."
   },
   "positions": [
     {
       "coin": "VVV",
-      "barsSinceEntry": 0,
-      "barsRemaining": 4,
+      "barsSinceEntry": 1,
+      "barsRemaining": 3,
       "entryPrice": 33.46,
-      "price": 33.513,
-      "returnSinceEntry": 0.001584,
+      "price": 32.4988,
+      "returnSinceEntry": -0.028727,
       "notionalUsd": 18.50,
-      "paperPnlUsd": 0.03
+      "paperPnlUsd": -0.53
     },
     {
       "coin": "STRK",
-      "barsSinceEntry": 0,
-      "barsRemaining": 4,
+      "barsSinceEntry": 1,
+      "barsRemaining": 3,
       "entryPrice": 0.06633,
-      "price": 0.06588,
-      "returnSinceEntry": -0.006784,
+      "price": 0.06291,
+      "returnSinceEntry": -0.051560,
       "notionalUsd": 18.50,
-      "paperPnlUsd": -0.13
+      "paperPnlUsd": -0.95
     }
   ],
   "orders": [
     {
       "coin": "STRK",
-      "reason": "entry - new high, 0 bar(s) into a 5-bar hold",
+      "reason": "entry - new high, 1 bar(s) into a 5-bar hold",
       "deltaNotionalUsd": 18.50,
       "placeable": true
     },
     {
       "coin": "VVV",
-      "reason": "entry - new high, 0 bar(s) into a 5-bar hold",
+      "reason": "entry - new high, 1 bar(s) into a 5-bar hold",
       "deltaNotionalUsd": 18.50,
       "placeable": true
     }
