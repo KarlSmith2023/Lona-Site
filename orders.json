@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-29T00:17:54.3949877+00:00",
+  "at": "2026-12-30T00:18:07.9525111+00:00",
   "mode": "DryRun",
   "paper": true,
   "note": "Paper book only. No order has been placed and nothing here is an account balance.",
-  "paperEquityUsd": 370,
+  "paperEquityUsd": 380,
   "eligibleCount": 20,
   "eligible": [
     "BTC",
@@ -28,23 +28,23 @@
     "ONDO"
   ],
   "weightPerLeg": 0.05,
-  "deployedFraction": 0.10,
+  "deployedFraction": 0.05,
   "excludedNonCrypto": [],
   "accountTooSmall": false,
-  "smallestViableAccountUsd": 370,
+  "smallestViableAccountUsd": 380,
   "minimumOrderValueUsd": 10,
-  "openPaperPnlUsd": -3.45,
-  "openPaperPnlPct": -0.009317,
+  "openPaperPnlUsd": -0.57,
+  "openPaperPnlPct": -0.001502,
   "forward": {
     "hasHistory": true,
-    "runs": 149,
+    "runs": 150,
     "startUsd": 1000,
-    "currentUsd": 1039.80,
+    "currentUsd": 1040.98,
     "peakUsd": 1072.74,
-    "returnSinceStart": 0.039799,
-    "drawdown": -0.030705,
+    "returnSinceStart": 0.040978,
+    "drawdown": -0.029606,
     "worstDrawdown": -0.032212,
-    "bandUsed": 0.1137,
+    "bandUsed": 0.1097,
     "outsideNormalBand": false,
     "history": [
       {
@@ -791,6 +791,11 @@
         "at": "2026-12-29T00:17:54.3949877+00:00",
         "equityUsd": 1039.80,
         "drawdown": -0.030705
+      },
+      {
+        "at": "2026-12-30T00:18:07.9525111+00:00",
+        "equityUsd": 1040.98,
+        "drawdown": -0.029606
       }
     ]
   },
@@ -807,29 +812,27 @@
     "why": "Finding 029: exiting a failed breakout after two days rather than five more than halved the drawdown in every year tested. It was the best column of a 70-cell grid, so no backtest can settle it - only days nobody has seen yet.",
     "heldCount": 1,
     "deployedFraction": 0.05,
-    "releasedEarly": [
-      "STRK"
-    ],
-    "openPaperPnlUsd": -0.11,
-    "givenUpUsd": -3.34,
+    "releasedEarly": [],
+    "openPaperPnlUsd": -0.57,
+    "givenUpUsd": 0.00,
     "forward": {
-      "daysRecorded": 134,
+      "daysRecorded": 135,
       "daysDiffered": 61,
-      "incumbentUsd": 337.01,
-      "shadowUsd": 318.99,
-      "returnGap": -0.060079,
+      "incumbentUsd": 338.19,
+      "shadowUsd": 318.54,
+      "returnGap": -0.065501,
       "incumbentWorstDrawdown": -0.093403,
-      "shadowWorstDrawdown": -0.084321,
-      "drawdownGap": 0.009082
+      "shadowWorstDrawdown": -0.085604,
+      "drawdownGap": 0.007799
     },
     "verdict": "Not adopted, and it is not an arbiter. Finding 035 measured that this comparison needs about 8.7 years to resolve, so it will never be settled by waiting. It is kept as a DIVERGENCE MONITOR: it is worth reading only if the two books drift further apart than the backtest says they should, which is evidence about the plumbing and never about which rule is better."
   },
   "goLive": {
     "requiredCleanDays": 90,
-    "cleanDaysInARow": 130,
+    "cleanDaysInARow": 131,
     "daysRemaining": 0,
     "streakStarted": "2026-08-22",
-    "lastRecorded": "2026-12-29",
+    "lastRecorded": "2026-12-30",
     "missedDays": 3,
     "contaminatedDays": 4,
     "voidedDays": 0,
@@ -837,42 +840,26 @@
     "longestGapHours": 103.4,
     "stalled": false,
     "met": true,
-    "summary": "130 clean days in a row. The operational gate is met; the next step is one hand-placed minimum-size order watched by a human, not a program.",
+    "summary": "131 clean days in a row. The operational gate is met; the next step is one hand-placed minimum-size order watched by a human, not a program.",
     "note": "Clearing this permits ONE hand-placed minimum-size order watched by a human. It does not permit automated trading, and there is no order-placement code in this build to permit."
   },
   "positions": [
     {
       "coin": "VVV",
-      "barsSinceEntry": 0,
-      "barsRemaining": 4,
+      "barsSinceEntry": 1,
+      "barsRemaining": 3,
       "entryPrice": 36.81,
-      "price": 36.588,
-      "returnSinceEntry": -0.006031,
-      "notionalUsd": 18.50,
-      "paperPnlUsd": -0.11
-    },
-    {
-      "coin": "STRK",
-      "barsSinceEntry": 4,
-      "barsRemaining": 0,
-      "entryPrice": 0.06633,
-      "price": 0.05437,
-      "returnSinceEntry": -0.180311,
-      "notionalUsd": 18.50,
-      "paperPnlUsd": -3.34
+      "price": 35.704,
+      "returnSinceEntry": -0.030046,
+      "notionalUsd": 19.00,
+      "paperPnlUsd": -0.57
     }
   ],
   "orders": [
     {
-      "coin": "STRK",
-      "reason": "entry - new high, 4 bar(s) into a 5-bar hold",
-      "deltaNotionalUsd": 18.50,
-      "placeable": true
-    },
-    {
       "coin": "VVV",
-      "reason": "entry - new high, 0 bar(s) into a 5-bar hold",
-      "deltaNotionalUsd": 18.50,
+      "reason": "entry - new high, 1 bar(s) into a 5-bar hold",
+      "deltaNotionalUsd": 19.00,
       "placeable": true
     }
   ],
@@ -880,13 +867,8 @@
     "wasChecked": true,
     "clean": true,
     "hasInversion": false,
-    "summary": "paper only - the rule wants 2 position(s) and none has been placed, which is the expected state while nothing is being traded",
+    "summary": "paper only - the rule wants 1 position(s) and none has been placed, which is the expected state while nothing is being traded",
     "problems": [
-      {
-        "coin": "STRK",
-        "status": "Missing",
-        "detail": "the rule wants it and the account does not hold it"
-      },
       {
         "coin": "VVV",
         "status": "Missing",
